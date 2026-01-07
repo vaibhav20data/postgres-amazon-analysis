@@ -57,7 +57,7 @@ Below are selected analyses and outputs that best demonstrate the depth of the p
 ## Sample Query Outputs
 
 ### 1. Q4 – Monthly Sales Trend (Month-over-Month Comparison)
-![Monthly Sales Trend](outputs/q4_monthly_sales.png)
+![Monthly Sales Trend](outputs/q4_sales_trend.png)
 
 Analyzes monthly revenue for 2023 and 2024 using window functions (LAG) to compare
 current month sales with the previous month and identify trends or seasonality.
@@ -65,7 +65,7 @@ current month sales with the previous month and identify trends or seasonality.
 ---
 
 ### 2. Q6 – Best-Selling Product Category by State
-![Best Category by State](outputs/q6_category_by_state.png)
+![Best Category by State](outputs/q6_best_selling_category.png)
 
 Identifies the top-performing product category in each state using aggregations
 and DENSE_RANK, highlighting regional demand patterns.
@@ -73,7 +73,7 @@ and DENSE_RANK, highlighting regional demand patterns.
 ---
 
 ### 3. Q7 – Customer Lifetime Value (CLV) Ranking
-![Customer Lifetime Value](outputs/q7_customer_clv.png)
+![Customer Lifetime Value](outputs/q7_customer_lifetime_value.png)
 
 Calculates total revenue contributed by each customer over time and ranks them
 to identify high-value customers.
@@ -89,7 +89,7 @@ products based on year-over-year percentage decline.
 ---
 
 ### 5. Q20 – Order Cancellation & Inventory Reconciliation (Stored Procedure)
-![Stored Procedure Execution](outputs/q20_procedure_execution.png)
+![Stored Procedure Execution](outputs/q20_stored_procedure.png)
 
 Demonstrates transactional backend logic using PL/pgSQL:
 - Validates order state  
